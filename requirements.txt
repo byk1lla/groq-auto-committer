@@ -1,0 +1,4 @@
+watchdog
+groq
+rich
+python-dotenv
