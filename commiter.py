@@ -22,8 +22,10 @@ from dotenv import load_dotenv
 import fnmatch
 
 # --- CONFIG ---
-ENV_FILE = ".env"
-STATS_FILE = ".commit_stats.json"
+# Script'in bulunduğu klasör (her zaman ~/Desktop/dependencies)
+SCRIPT_DIR = os.path.dirname(os.path.abspath(__file__))
+ENV_FILE = os.path.join(SCRIPT_DIR, ".env")
+STATS_FILE = os.path.join(SCRIPT_DIR, ".commit_stats.json")
 
 console = Console()
 last_commit_time = 0
